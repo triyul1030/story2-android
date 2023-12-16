@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">StoryApp2</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="sign_in">Sign In</string>
+    <string name="intro_page_title">Story App!</string>
+    <string name="intro_page_subtitle">Story app is an application for sharing stories through photos and descriptions.</string>
+    <string name="sign_up_or_in_page_title">Fill in the following data</string>
+    <string name="data_not_valid">Data not valid</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="submit">Submit</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="camera">Camera</string>
+    <string name="gallery">Gallery</string>
+    <string name="choose_take_photo">Choose or take photo first</string>
+    <string name="caption">Your caption</string>
+    <string name="upload">Upload</string>
+    <string name="add_story">Add Story</string>
+    <string name="detail_story">Detail Story</string>
+    <string name="insert_name">Insert name</string>
+
+
+    <string name="message_login_page">Masukkan dulu datamu ya</string>
+    <string name="title_login_page">Sudah siap untuk membaca dan menulis cerita?</string>
+    <string name="map">Map</string>
+    <string name="option_normal">Normal</string>
+    <string name="option_satellite">Satellite</string>
+    <string name="option_terrain">Terrain</string>
+    <string name="option_hybrid">Hybrid</string>
+    <string name="try_again">Try Again</string>
+    <string name="warning_password">Minimal 8 characters</string>
+    <string name="add_story_with_location">Add story with location</string>
+    <string name="story_image">story_image</string>
+</resources>
