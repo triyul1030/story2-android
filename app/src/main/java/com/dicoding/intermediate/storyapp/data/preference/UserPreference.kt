@@ -38,6 +38,7 @@ class UserPreference private constructor(private val dataStore: DataStore<Prefer
         dataStore.edit { preferences ->
             preferences.clear()
         }
+
         INSTANCE = null
     }
 
